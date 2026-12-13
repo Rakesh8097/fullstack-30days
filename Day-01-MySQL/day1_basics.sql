@@ -3,9 +3,9 @@
  use college_db;
 
 create table students(
-    -> id int auto_increment primary key,
+    -> id int auto_increment primary key, 
     -> name varchar(150) not null,
-    -> course varchar(150) not null,
+    -> course varchar(150) not null, 
     -> email varchar(250) not null unique,
     -> city varchar(150) not null,
     -> marks decimal(5,2) not null); 
