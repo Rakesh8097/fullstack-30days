@@ -162,3 +162,5 @@ mysql> create trigger prevent_insert
     -> end //
 insert into employee(name,email)values('Asfan','asfan@gmail.com');
 ERROR 1644 (45000): You can not insert data in it.
+
+
